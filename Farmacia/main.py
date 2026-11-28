@@ -35,7 +35,7 @@ for med in inventario:
 separador("3. POLIMORFISMO: ventas con reglas distintas")
 print(paracetamol.vender(5))                      # válida
 print(paracetamol.vender(15))                     # excede límite de genérico (10)
-print(panadol.vender(3))                          # válida
+print(panadol.vender(3))                          # válida  
 print(panadol.vender(8))                          # excede límite de marca (5)
 print(alprazolam.vender(1))                       # sin receta -> rechazada
 print(alprazolam.vender(1, receta=True))          # sin cédula -> rechazada
@@ -65,4 +65,6 @@ print("Registro de ventas de Alprazolam:", alprazolam.registro_ventas)
 # ---------- 6. Stock final ----------
 separador("6. STOCK FINAL")
 for med in inventario:
-    print(f"{med.nombre:<20} stock: {med.stock}")
+    print(f"{med.nombre:<20} stock: {med.stock}") 
+
+

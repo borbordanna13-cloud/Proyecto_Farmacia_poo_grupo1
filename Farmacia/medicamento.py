@@ -86,3 +86,9 @@ class Medicamento:
         total = self.calcular_precio_final() * cantidad
         return (f"VENTA EXITOSA: {cantidad} x {self.nombre} "
                 f"= ${total:.2f} (stock restante: {self.stock})")
+
+if __name__ == "__main__":
+    m = Medicamento("Medicamento base", "Laboratorio X", 4.00, 20)
+    print(m.descripcion())
+    print(m.vender(3))
+    print(m.vender(50))
